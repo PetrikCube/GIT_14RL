@@ -1,3 +1,5 @@
 Elso verzio
 Masodik verzio
 feature2 valtozas
+feature3 valtozas
+Feature3 valtozas
